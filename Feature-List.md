@@ -57,6 +57,7 @@ Unity Tools has following name space category
 
 - Configure file saves/loads with xml format.
 - Configure Data is class so that other class can edit its values directly.
+- Configure Data will automatically update to new class, without losing data in file.
 - There is a Configure GUI Tools to help draw configure value with OnGUI function.
 - The order of loading configure file is following:
   - Configure class loads xml file from disk on its Awake function.
