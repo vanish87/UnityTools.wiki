@@ -1,4 +1,4 @@
-Unity Tools has following name space catagory
+Unity Tools has following name space category
 
 ## Rendering
 
@@ -13,7 +13,7 @@ Unity Tools has following name space catagory
 ### Depth
 
 - Render to Depth Texture
-- Render to Normal Texuture
+- Render to Normal Texture
 
 ### Projection
 
@@ -53,9 +53,20 @@ Unity Tools has following name space catagory
 - json
 - Texture to base64
 
-### configure
+### Configure
 
-- configure file base
+- Configure file saves/loads with xml format.
+- The order of loading configure file is following:
+  - Configure class loads xml file from disk on its Awake function.
+  - User calls RegisterOnConfigureChanged to add user defined handler for configure.
+  - Configure class notify event OnConfigureChanged to all user defined handler on its Start function.
+- So it is recommended that user register their handler on OnEnable, then let Configure class to notify user when configure file is ready, or is reloaded.
+- Singleton and NoneMono Configure class work similar way, it is safe to use Singleton instance after Awake because Singleton configure has loaded it on its Awake function.
+- [Here](https://github.com/vanish87/UnityTools/tree/master/UnityTools/Assets/Common/ConfigureExample) has an example of three types of configure files
+  1. MonoConfigure: The normal configure file from MonoBehaviour, which can have multiple copies.
+  2. SingletonMonoConfigure: will have only one instance.
+  3. NoneMonoConfigure: will let user to create them manually.
+- Next: [Configure Scene](https://github.com/vanish87/UnityTools/projects/2#card-26698851) [Congfiure Editor](https://github.com/vanish87/UnityTools/projects/2#card-26698792)
 
 ### GPU-CPU data transfer
 
