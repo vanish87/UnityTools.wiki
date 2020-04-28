@@ -29,6 +29,7 @@ Unity Tools has following name space category
 
 - Post Effect Base
 - Apply post effect to textures in disk
+- Unity Blur Tool
 
 ### Texture Creation and Management
 
@@ -38,6 +39,10 @@ Unity Tools has following name space category
 ### VolumeTexture
 
 - Texture Viewer
+
+### Texture Composit
+
+- combines an array of texture into a big texture
 
 
 
@@ -72,14 +77,17 @@ Unity Tools has following name space category
 - So it is recommended that user register their handler on OnEnable, then let Configure class to notify user when configure file is ready, or is reloaded.
 - Singleton and NoneMono Configure class work similar way, it is safe to use Singleton instance after Awake because Singleton configure has loaded it on its Awake function.
 - [Here](https://github.com/vanish87/UnityTools/tree/master/UnityTools/Assets/Common/ConfigureExample) has an example of three types of configure files
-  1. MonoConfigure: The normal configure file from MonoBehaviour, which can have multiple copies.
-  2. SingletonMonoConfigure: will have only one instance.
-  3. NoneMonoConfigure: will let user to create them manually.
+
+1. MonoConfigure: The normal configure file from MonoBehaviour, which can have multiple copies.
+   2. SingletonMonoConfigure: will have only one instance.
+2. NoneMonoConfigure: will let user to create them manually.
+
 - Next: [Configure Scene](https://github.com/vanish87/UnityTools/projects/2#card-26698851) [Congfiure Editor](https://github.com/vanish87/UnityTools/projects/2#card-26698792)
 
 ### GPU-CPU data transfer
 
 - Async data request
+
 - Async data writer
 
 ### resource management
@@ -87,8 +95,9 @@ Unity Tools has following name space category
 ### design pattern
 
 - singleton
-  - mono
-  - system
+- mono
+- system
+
 - factory
 - event
 
@@ -106,7 +115,21 @@ Unity Tools has following name space category
 
 ### command line
 
+### Object Manager
+
+- Object Tracker: Update a list of tracked objects based on list of input
+
 ### Jobs Queue
+
+### Size Grid: Display grids for matching unity word with real world size
+
+### Unit: Unity<=>Real World unit convert constant
+
+### Area
+
+### System
+
+- Launcher that controllers order of init, deinit and reload
 
 ## Network
 
@@ -117,18 +140,29 @@ Unity Tools has following name space category
 ### UDP
 
 - socket
+- Message Data Sync
 
 ### HTTP
 
 - server
 
+### Osc Tool
+
+- sender tool
+
+## Animation
+
+### TimeLine
 
 
-## GUI：
+
+## GUITool：
 
 ### PerfsGUI
 
 ### ConfigureGUI
+
+### GUIMenuGroup
 
 ## ComputeShader
 
@@ -144,9 +178,19 @@ Unity Tools has following name space category
 
 ### min distance
 
+## Physics
+
+### Kinetics Model
+
 
 
 ## Debug
+
+### LogTool
+
+## Editor
+
+### Disable Edit in Inspector
 
 
 
